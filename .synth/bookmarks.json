@@ -1,0 +1,29 @@
+{
+  "schema": "synth.semantic-bookmarks/v1",
+  "items": [
+    {
+      "id": "apni-name-poa-labillardierei",
+      "url": "https://id.biodiversity.org.au/name/apni/67198",
+      "kind": "page",
+      "title": "APNI Name \u2014 Poa labillardierei Steud."
+    },
+    {
+      "id": "apni-node-poa-labillardierei",
+      "url": "https://id.biodiversity.org.au/node/apni/2896600",
+      "kind": "page",
+      "title": "APNI/APC Node \u2014 Poa labillardierei Steud."
+    },
+    {
+      "id": "gbif-poa-labillardierei",
+      "url": "https://www.gbif.org/species/2704228",
+      "kind": "page",
+      "title": "GBIF \u2014 Poa labillardierei Steud."
+    },
+    {
+      "id": "vicflora-poa-labillardierei",
+      "url": "https://vicflora.rbg.vic.gov.au/flora/taxon/3772b3e3-8c1e-4391-9b96-37447ec7432a",
+      "kind": "page",
+      "title": "VicFlora \u2014 Poa labillardierei Steud."
+    }
+  ]
+}

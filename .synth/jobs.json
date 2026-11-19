@@ -1,0 +1,19 @@
+{
+  "schema": "synth.jobs/v1",
+  "items": [
+    {
+      "id": "poa-labillardierei-taxon-ttl",
+      "kind": "compile",
+      "source_path": "eco-intent/poa-labillardierei/ontology/taxon.ttl",
+      "out_q42": "poa-labillardierei-15c-taxon.q42",
+      "ingest_to_graph": false
+    },
+    {
+      "id": "poa-labillardierei-index-ttl",
+      "kind": "compile",
+      "source_path": "eco-intent/poa-labillardierei/ontology/index.ttl",
+      "out_q42": "poa-labillardierei-15c-index.q42",
+      "ingest_to_graph": false
+    }
+  ]
+}

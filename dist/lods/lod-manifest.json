@@ -1,0 +1,152 @@
+{
+  "schema": "intenteco.lod-manifest/v1",
+  "slug": "poa-labillardierei",
+  "did": "did:q42:taxon:poa_labillardierei",
+  "kingdom": "flora",
+  "source_10d": {
+    "file": "poa-labillardierei.10d",
+    "bytes": 290392,
+    "sha256": "385813a658080831cdd8179df29eb05a33c93e200cc2bb63a820ca56252f37e2",
+    "vertices": 7918,
+    "triangles": 14584,
+    "bounds_min": [
+      -1.0183000564575195,
+      -0.6783000230789185,
+      -0.9197999835014343
+    ],
+    "bounds_max": [
+      0.9645000100135803,
+      1.2050000429153442,
+      0.9722999930381775
+    ]
+  },
+  "synth_hmc": "C:\\github\\synth\\production\\intenteco-lod-poa-labillardierei-1795061432-41b4c0.hmc",
+  "synth_export_dir": "C:\\github\\synth\\production\\intenteco-lod-poa-labillardierei-1795061432-41b4c0",
+  "lods": {
+    "lod0": {
+      "bytes": 105232,
+      "sha256": "3b8b155bf215d4f6ad68b4c63aabb2ad3df62ad8e8f993645da55cdbf359737c",
+      "vertices": 4326,
+      "triangles": 7400,
+      "bounds_min": [
+        -1.0178272724151611,
+        -0.6780555248260498,
+        -0.9193525314331055
+      ],
+      "bounds_max": [
+        0.9642505049705505,
+        1.2050000429153442,
+        0.9720257520675659
+      ],
+      "sections": [
+        "QuantizedMesh",
+        "FieldSidecar",
+        "SurfaceReading"
+      ],
+      "file": "poa-labillardierei-lod0.10d",
+      "distance_band_m": "0-25m",
+      "local_url": "/intenteco/poa-labillardierei/dist/lods/poa-labillardierei-lod0.10d",
+      "remote_url": "https://raw.githubusercontent.com/intenteco/poa-labillardierei/main/dist/lods/poa-labillardierei-lod0.10d"
+    },
+    "lod1": {
+      "bytes": 38384,
+      "sha256": "8976d233b881c1cfca18afcf4a43395e91b477b8d9fb7fb7ff22922ea82c8b7d",
+      "vertices": 1566,
+      "triangles": 2700,
+      "bounds_min": [
+        -0.7432271242141724,
+        -0.675703227519989,
+        -0.731177031993866
+      ],
+      "bounds_max": [
+        0.7722374200820923,
+        1.0273785591125488,
+        0.7674157023429871
+      ],
+      "sections": [
+        "QuantizedMesh",
+        "FieldSidecar",
+        "SurfaceReading"
+      ],
+      "file": "poa-labillardierei-lod1.10d",
+      "distance_band_m": "25-90m",
+      "local_url": "/intenteco/poa-labillardierei/dist/lods/poa-labillardierei-lod1.10d",
+      "remote_url": "https://raw.githubusercontent.com/intenteco/poa-labillardierei/main/dist/lods/poa-labillardierei-lod1.10d"
+    },
+    "lod2": {
+      "bytes": 13720,
+      "sha256": "024ae72c7d386848bcf7db42adc8ae0fc472f168c3564e0deaee5be691504fe2",
+      "vertices": 584,
+      "triangles": 880,
+      "bounds_min": [
+        -0.52703458070755,
+        -0.5255001187324524,
+        -0.5503780245780945
+      ],
+      "bounds_max": [
+        0.5988815426826477,
+        1.02733314037323,
+        0.5808889865875244
+      ],
+      "sections": [
+        "QuantizedMesh",
+        "FieldSidecar",
+        "SurfaceReading"
+      ],
+      "file": "poa-labillardierei-lod2.10d",
+      "distance_band_m": ">90m",
+      "local_url": "/intenteco/poa-labillardierei/dist/lods/poa-labillardierei-lod2.10d",
+      "remote_url": "https://raw.githubusercontent.com/intenteco/poa-labillardierei/main/dist/lods/poa-labillardierei-lod2.10d"
+    },
+    "aboveground_lod1": {
+      "bytes": 36764,
+      "sha256": "7d265c0a12a4d4eac28d50ddb80a4874920df0fa329c320b274f46f9b79eea3c",
+      "vertices": 1561,
+      "triangles": 2440,
+      "bounds_min": [
+        -0.7432271242141724,
+        -0.20000000298023224,
+        -0.731177031993866
+      ],
+      "bounds_max": [
+        0.7722374200820923,
+        1.0273785591125488,
+        0.7674157023429871
+      ],
+      "sections": [
+        "QuantizedMesh",
+        "FieldSidecar",
+        "SurfaceReading"
+      ],
+      "file": "poa-labillardierei-aboveground-lod1.10d",
+      "distance_band_m": "25-90m (y >= -0.20m)",
+      "local_url": "/intenteco/poa-labillardierei/dist/lods/poa-labillardierei-aboveground-lod1.10d",
+      "remote_url": "https://raw.githubusercontent.com/intenteco/poa-labillardierei/main/dist/lods/poa-labillardierei-aboveground-lod1.10d"
+    },
+    "rhizosphere": {
+      "bytes": 18408,
+      "sha256": "7f6b156f0fe4ab1660fe5b6d71216cefbedc6c3d8124a8f629ea8b6f91704c97",
+      "vertices": 820,
+      "triangles": 1111,
+      "bounds_min": [
+        -0.6954575181007385,
+        -0.675703227519989,
+        -0.6553453207015991
+      ],
+      "bounds_max": [
+        0.7034929990768433,
+        0.15000000596046448,
+        0.6985141634941101
+      ],
+      "sections": [
+        "QuantizedMesh",
+        "FieldSidecar",
+        "SurfaceReading"
+      ],
+      "file": "poa-labillardierei-rhizosphere.10d",
+      "distance_band_m": "xray-subterranean (y <= 0.15m)",
+      "local_url": "/intenteco/poa-labillardierei/dist/lods/poa-labillardierei-rhizosphere.10d",
+      "remote_url": "https://raw.githubusercontent.com/intenteco/poa-labillardierei/main/dist/lods/poa-labillardierei-rhizosphere.10d"
+    }
+  }
+}
