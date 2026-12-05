@@ -1,0 +1,55 @@
+@prefix ecopunk: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix po: <http://purl.obolibrary.org/obo/PO_> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix qudt: <http://qudt.org/schema/qudt/> .
+@prefix unit: <http://qudt.org/vocab/unit/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/poa-labillardierei>
+    a ecopunk:TaxonEmbodiment , dwc:Taxon ;
+    dwc:scientificName "Poa labillardierei Steud." ;
+    dwc:vernacularName "Common Tussock-grass" ;
+    dwc:family "Poaceae" ;
+    dwc:order "Poales" ;
+    dwc:taxonConceptID <https://id.biodiversity.org.au/node/apni/2911536> ;
+    ecopunk:gbifUsageKey "4119391"^^xsd:integer ;
+    ecopunk:alaOccurrenceCount "31508"^^xsd:integer ;
+    ecopunk:domesticationStatus "wild_indigenous" ;
+    ecopunk:photosyntheticPathway "C3" ;
+    ecopunk:fireResponse "resprouter" ;
+    ecopunk:maxHeightM "1.05"^^xsd:double ;
+    ecopunk:rootDepthM "0.65"^^xsd:double ;
+    ecopunk:leafMassPerAreaGm2 "92.0"^^xsd:double ;
+    ecopunk:leafDryMatterContentMgG "395.0"^^xsd:double ;
+    ecopunk:leafNitrogenMgG "14.2"^^xsd:double ;
+    ecopunk:seedDryMassMg "0.52"^^xsd:double ;
+    prov:wasDerivedFrom <https://doi.org/10.1038/s41597-021-01006-6> , <https://id.biodiversity.org.au/node/apni/2911536> .
+
+<https://ecopunk.org/entity/taxa/macropus-giganteus> ecopunk:canGrazeTaxon <https://ecopunk.org/entity/taxa/poa-labillardierei> .
+<https://ecopunk.org/entity/taxa/vombatus-ursinus> ecopunk:canGrazeTaxon <https://ecopunk.org/entity/taxa/poa-labillardierei> .
+
+# Responsive Cross-Entity Environmental Rules (SLG-VM N3Logic)
+{
+    ?actor ecopunk:overlapsCanopyVolume ?inst .
+    ?inst ecopunk:taxon <https://ecopunk.org/entity/taxa/poa-labillardierei> .
+} => {
+    ?inst ecopunk:activatesMorph <https://ecopunk.org/entity/taxa/poa-labillardierei#morph_walkthrough_parting> ;
+          ecopunk:emitsTopic <https://ecopunk.org/topic/foliage_parted> .
+} .
+
+{
+    ?grazer ecopunk:canGrazeTaxon <https://ecopunk.org/entity/taxa/poa-labillardierei> ;
+            ecopunk:bitesInstance ?inst .
+    ?inst ecopunk:taxon <https://ecopunk.org/entity/taxa/poa-labillardierei> .
+} => {
+    ?inst ecopunk:activatesMorph <https://ecopunk.org/entity/taxa/poa-labillardierei#morph_grazed_defoliation> ;
+          ecopunk:schedulesThermalTimeRegrowth true .
+} .
+
+{
+    ?inst ecopunk:taxon <https://ecopunk.org/entity/taxa/poa-labillardierei> ;
+          ecopunk:plantedOnSlopedTerrain ?cell .
+} => {
+    ?inst ecopunk:enforcesSubterraneanRootBoundaryIK <https://ecopunk.org/entity/taxa/poa-labillardierei#joint_root_tip> .
+} .
